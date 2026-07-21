@@ -18,3 +18,4 @@ cmake ..
 make -j
 ./example/streamShow/streamShow
 ```
+仍有完善的地方，望多多pull requests
